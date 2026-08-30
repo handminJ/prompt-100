@@ -95,7 +95,7 @@ export const TOOLS: Tool[] = [
   t('adobe-podcast', 'Adobe Podcast', 'Adobe', 'audio', 'freemium', 'https://podcast.adobe.com', ['audio repair', 'noise', 'mic quality', 'podcast']),
   t('moises', 'Moises', 'Moises', 'audio', 'freemium', 'https://moises.ai', ['stem separation', 'practice', 'key change', 'musician']),
 
-  // 코딩과 개발 (20)
+  // 코딩과 개발 (21)
   t('github-copilot', 'GitHub Copilot', 'GitHub', 'code', 'freemium', 'https://github.com/features/copilot', ['code', 'autocomplete', 'ide', 'pull request']),
   t('cursor', 'Cursor', 'Anysphere', 'code', 'freemium', 'https://cursor.com', ['code', 'editor', 'refactoring', 'codebase', 'agent']),
   t('claude-code', 'Claude Code', 'Anthropic', 'code', 'paid', 'https://claude.com/product/claude-code', ['code', 'terminal', 'agent', 'refactoring', 'test']),
@@ -116,6 +116,7 @@ export const TOOLS: Tool[] = [
   t('qodo', 'Qodo', 'Qodo', 'code', 'freemium', 'https://www.qodo.ai', ['test', 'code review', 'coverage', 'pull request']),
   t('coderabbit', 'CodeRabbit', 'CodeRabbit', 'code', 'freemium', 'https://www.coderabbit.ai', ['code review', 'pull request', 'ci', 'comment']),
   t('warp', 'Warp', 'Warp', 'code', 'freemium', 'https://www.warp.dev', ['terminal', 'agent', 'shell', 'workflow', 'devops']),
+  t('agent-qa', 'Agent QA', 'Vostride', 'code', 'free', 'https://vostride.com', ['testing', 'quality assurance', 'regression', 'mcp', 'browser']),
 
   // 자동화와 에이전트 (18)
   t('perplexity', 'Perplexity', 'Perplexity AI', 'agent', 'freemium', 'https://www.perplexity.ai', ['search', 'research', 'citation', 'realtime']),
