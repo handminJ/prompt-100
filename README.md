@@ -1,6 +1,6 @@
 # Prompt 100
 
-주요 AI 도구 100개를 6개 갈래로 정리하고, 각 도구마다 그대로 복사해서 쓸 수 있는 프롬프트 템플릿을 붙인 레퍼런스 사이트입니다.
+주요 AI 도구 101개를 6개 갈래로 정리하고, 각 도구마다 그대로 복사해서 쓸 수 있는 프롬프트 템플릿을 붙인 레퍼런스 사이트입니다.
 
 <br>
 
@@ -20,7 +20,7 @@ Prompt 100은 그 간격을 메우려고 만들었습니다. 도구를 소개하
 [출력 형식]  어떤 모양으로 돌려줘야 하는가
 ```
 
-이것이 이 사이트의 뼈대입니다. 100개 도구의 모든 템플릿이 예외 없이 이 세 칸으로 나뉘어 있습니다.
+이것이 이 사이트의 뼈대입니다. 101개 도구의 모든 템플릿이 예외 없이 이 세 칸으로 나뉘어 있습니다.
 
 프롬프트를 통째로 던져주면 복사해서 한 번 쓰고 끝납니다. 세 조각으로 나눠두면 어느 자리에 자기 상황을 끼워 넣어야 하는지 눈에 보이고, 다음 프롬프트를 직접 쓸 때 재사용할 수 있는 뼈대가 남습니다. 조각별 복사와 전체 복사를 모두 지원합니다.
 
@@ -40,7 +40,7 @@ Prompt 100은 그 간격을 메우려고 만들었습니다. 도구를 소개하
 
 <br>
 
-## 수록된 도구 100개
+## 수록된 도구 101개
 
 **텍스트와 LLM (18)**
 ChatGPT, Claude, Gemini, DeepSeek, Llama, Mistral, Grok, Qwen, Kimi, Microsoft Copilot, Cohere Command, Amazon Nova, GLM, HyperCLOVA X, EXAONE, Poe, OpenRouter, Gemma
@@ -54,8 +54,8 @@ Sora, Runway, Veo, Pika, Kling, Luma Dream Machine, Hailuo, Wan, Seedance, Vidu,
 **오디오와 음성 (12)**
 ElevenLabs, Suno, Udio, Stable Audio, Whisper, AssemblyAI, Cartesia, Murf, PlayAI, Typecast, Adobe Podcast, Moises
 
-**코딩과 개발 (20)**
-GitHub Copilot, Cursor, Claude Code, Codex, Windsurf, Gemini CLI, Cline, Aider, Continue, v0, Bolt, Lovable, Replit Agent, Devin, JetBrains AI, Amazon Q Developer, Tabnine, Qodo, CodeRabbit, Warp
+**코딩과 개발 (21)**
+GitHub Copilot, Cursor, Claude Code, Codex, Windsurf, Gemini CLI, Cline, Aider, Continue, v0, Bolt, Lovable, Replit Agent, Devin, JetBrains AI, Amazon Q Developer, Tabnine, Qodo, CodeRabbit, Warp, Agent QA
 
 **자동화와 에이전트 (18)**
 Perplexity, Notion AI, Make, Zapier, n8n, Manus, Genspark, Dify, Flowise, Gumloop, Gamma, Napkin, Elicit, Consensus, Otter, Granola, Glean, Copilot Studio

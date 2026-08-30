@@ -1031,6 +1031,13 @@ export const en: ContentDict = {
     tips: ['Let the agent read the failure output rather than describing it. The terminal is the one place where evidence is already right there.', 'Require confirmation for anything destructive. An agent with an unconfirmed rm is a bad afternoon.'],
     prompt: { title: 'Diagnose before you change', role: 'You diagnose before you change anything, and you never run a destructive command without asking.', context: 'Symptom: [what is wrong]. Investigate with read only commands first. Tell me what you found before proposing a fix.', format: 'Commands you ran and what each showed, then the diagnosis, then the proposed fix as a command I have to approve.' },
   },
+  'agent-qa': {
+    tagline: 'Natural language regression tests with reviewable evidence',
+    description: 'Agent QA runs web, mobile and desktop application tests from natural language through its CLI or MCP server. The FSL-1.1-ALv2 source-available package has no software fee for permitted use and converts to Apache-2.0 after two years; configured model, browser or device providers may charge separately.',
+    strengths: ['Repeating application journeys without hand-written test scripts', 'Retaining execution memory when the interface changes', 'Capturing steps, screenshots, logs and results for review'],
+    tips: ['State the starting URL, user role and expected outcome. A concrete journey is easier to verify than a broad instruction to test everything.', 'Use dedicated test credentials and data. Do not place production secrets in a test task or committed configuration.'],
+    prompt: { title: 'Run a regression journey with evidence', role: 'Act as a QA engineer testing the application through the user interface.', context: 'Start at [URL or app]. As [test user role], complete this journey: [steps]. The expected outcome is [observable result]. Use only the supplied test account and stop before any destructive or irreversible action.', format: 'Report each check as pass or fail, include the observed result, and retain screenshots and logs for any failed step.' },
+  },
   manus: {
     tagline: 'An agent that hands back a finished artefact',
     description: 'Manus runs long autonomous sessions in its own virtual machine, browsing, writing code and producing a deliverable such as a report, a spreadsheet or a small site.',
